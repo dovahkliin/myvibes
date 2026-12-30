@@ -199,7 +199,44 @@ footer {
   font-size: 0.9rem;
   color: var(--text);
 }
+.episodes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
 
+.episodes label {
+    background-color: #111a31;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.episodes input {
+    accent-color: #f8a233
+}
+.favorite {
+     background-color: #111a31;
+    color: white;
+    width: 250px;
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+.quiz {
+    background-color: #111a31;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.quiz summary {
+    color: #f8a233;
+    font-weight: bold;
+}
 /* Планшеты и телефоны */
 @media (max-width: 1050px) {
   .container { width: 90%; }
