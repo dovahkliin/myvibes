@@ -1,8 +1,8 @@
 /* Изменение 3. Акцентный цвет кнопки, звёзд и подзаголовка. */
 :root {
-  --accent: #ff834b;
+  --accent: #fdc838;
   --space: #080e20;
-  --text: #c5cde2;
+  --text: #b6c6ed;
 }
 
 * { box-sizing: border-box; }
@@ -143,11 +143,11 @@ h2::after {
 article {
   background: #111a31;
   overflow: hidden;
-  border-radius: 16px; /* Изменение 4. Скругление карточек. */
+  border-radius: 18px; /* Изменение 4. Скругление карточек. */
 }
 
 .portrait {
-  height: 225px; /* Изменение 5. Высота портретов. */
+  height: 230px; /* Изменение 5. Высота портретов. */
   background-image: var(--faces);
   background-size: 303% auto;
   background-repeat: no-repeat;
